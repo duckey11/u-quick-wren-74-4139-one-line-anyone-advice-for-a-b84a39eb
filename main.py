@@ -9,7 +9,7 @@ import os
 
 LINE = (
     "Put your shoes by the door tonight, so tomorrow starts with "
-    "one small, ready step instead of a search."
+    "one small, ready step instead of a scramble."
 )
 
 
